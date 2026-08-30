@@ -1,0 +1,9 @@
+{
+  "name": "ScoutGemPetrifyConfig",
+  "version_number": "1.1.4",
+  "website_url": "",
+  "description": "Configure or disable petrify penalty values for the Scout Gems in PEAK.",
+  "dependencies": [
+    "BepInEx-BepInExPack_PEAK-5.4.75301"
+  ]
+}
